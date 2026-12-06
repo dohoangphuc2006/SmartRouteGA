@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-12T14:55:52.002689+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.67.0"
+  },
+  "sizes": [
+    10,
+    20,
+    50
+  ],
+  "algorithm_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "data_seed": 42,
+  "config": {
+    "population_size": 100,
+    "generations": 200,
+    "crossover_rate": 0.9,
+    "mutation_rate": 0.1,
+    "tournament_size": 3,
+    "elite_size": 2,
+    "seed": 42,
+    "two_opt_interval": 10,
+    "two_opt_max_passes": 20,
+    "improvement_epsilon": 1e-09,
+    "trace_limit_per_operator": 0
+  },
+  "timing": "Initialization through final history, including 2-opt; excludes data, matrices, plots and export.",
+  "std": "Sample standard deviation, ddof=1",
+  "trace_enabled": false
+}
