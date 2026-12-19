@@ -15,25 +15,45 @@ Một xe rời kho, ghé mỗi điểm đúng một lần rồi trở về kho. 
 
 ## Chạy ứng dụng
 
-Mở PowerShell tại thư mục chứa README. Môi trường Python 3.12.10 và thư viện đã có trong `.venv` trên máy hiện tại:
+Chuẩn bị Git và Python 3.12 (dự án đã được kiểm thử với Python 3.12.10).
+
+### 1. Tải mã nguồn
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -m streamlit run app.py
+git clone https://github.com/dohoangphuc2006/SmartRouteGA.git
+cd SmartRouteGA
 ```
 
-Mở địa chỉ terminal hiển thị, thường là `http://localhost:8501`. Dừng bằng `Ctrl+C`.
+Nếu đã tải mã nguồn về máy, mở terminal tại thư mục chứa `app.py`.
 
-Nếu cài trên máy mới:
+### 2. Tạo môi trường và cài đặt thư viện
+
+Trên Windows, chạy các lệnh sau trong PowerShell:
 
 ```powershell
+python --version
 python -m venv .venv
-.\.venv\Scripts\python.exe -X utf8 -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -X utf8 -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -X utf8 -m pip check
+```
+
+Nếu cần chạy kiểm thử, cài thêm thư viện từ `requirements-dev.txt`:
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -m pip install -r requirements-dev.txt
+```
+
+### 3. Khởi động Streamlit
+
+```powershell
 .\.venv\Scripts\python.exe -X utf8 -m streamlit run app.py
 ```
 
-Chỉ chạy ứng dụng thì có thể cài `requirements.txt`; `requirements-dev.txt` thêm pytest.
-Các lệnh gọi thẳng Python nên không cần kích hoạt Activate.ps1. Trên macOS/Linux dùng `python3 -m venv .venv` và thay đường dẫn Python bằng `.venv/bin/python`. Tạo lại môi trường khi chuyển máy, không sao chép thư mục `.venv`.
+Mở địa chỉ hiển thị trong terminal, thường là `http://localhost:8501`. Dừng ứng dụng bằng `Ctrl+C`.
+
+Các lần chạy tiếp theo chỉ cần thực hiện bước 3 nếu môi trường và thư viện đã được cài đặt. Các lệnh gọi trực tiếp Python trong `.venv` có thể chạy mà không cần kích hoạt môi trường ảo.
+
+Trên macOS/Linux, sử dụng `python3 -m venv .venv` và thay đường dẫn `.\.venv\Scripts\python.exe` trong các lệnh trên bằng `.venv/bin/python`.
 
 ## Cách sử dụng
 
