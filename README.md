@@ -7,10 +7,8 @@ Một xe rời kho, ghé mỗi điểm đúng một lần rồi trở về kho. 
 
 Đã hoàn thành Phần 1–3: mô hình và thiết kế, GA/Hybrid GA, giao diện tương tác và thực nghiệm. Phần 4 (báo cáo cuối cùng và bảo vệ) tiếp tục theo checklist.
 
-- [Thiết kế Phần 1](docs/PHAN_1_THIET_KE.md).
-- [Bàn giao và kết quả Phần 2–3](docs/PHAN_2_3_KET_QUA.md).
-- [Kế hoạch và checklist](docs/SmartRoute-GA-TASKS.md).
-- [Nhập/xuất CSV, xác thực và hướng dẫn nghiệm thu](docs/CSV_VALIDATION.md).
+- [Dữ liệu đầu vào mẫu](docs/examples/delivery_points.csv).
+- [Tuyến đường GA xuất mẫu](docs/examples/smartroute_ga_route.csv).
 - [Số liệu tổng hợp](experiments/results/summary.csv), [so sánh từng cặp](experiments/results/paired_comparison.csv), [biểu đồ tổng hợp](experiments/results/summary.png).
 
 ## Chạy ứng dụng
@@ -92,7 +90,7 @@ Cấu hình không hợp lệ (ví dụ tournament lớn hơn quần thể) hi�
 .\.venv\Scripts\python.exe -X utf8 -m pytest -q
 ```
 
-Đã đạt **118 test** ngày 13/11/2026, gồm 47 ca bổ sung cho CSV/xác thực. Bao phủ ví dụ tính tay, nghiệm chính xác cho bài toán nhỏ, seed tái lập, toán tử và lịch 2-opt, xuất file/benchmark, biểu đồ, các chế độ giao diện, CSV hợp lệ/sai, chuyển nguồn dữ liệu, 3/100 điểm và từ chối nghiệm sai. Đã chạy thử CSV mẫu trên trình duyệt và tải lại CSV tuyến; xem bằng chứng trong [hướng dẫn nghiệm thu](docs/CSV_VALIDATION.md).
+Đã đạt **118 test** ngày 13/11/2026, gồm 47 ca bổ sung cho CSV/xác thực. Bao phủ ví dụ tính tay, nghiệm chính xác cho bài toán nhỏ, seed tái lập, toán tử và lịch 2-opt, xuất file/benchmark, biểu đồ, các chế độ giao diện, CSV hợp lệ/sai, chuyển nguồn dữ liệu, 3/100 điểm và từ chối nghiệm sai. Đã chạy thử CSV mẫu trên trình duyệt và tải lại CSV tuyến. Có thể xem [tuyến GA xuất từ lần chạy thử](docs/examples/smartroute_ga_route.csv).
 
 Streamlit AppTest cần kết nối socket nội bộ. Trong môi trường Codex hạn chế mạng, các test giao diện được chạy ngoài sandbox; terminal thông thường trên máy dùng lệnh trên.
 
