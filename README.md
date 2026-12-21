@@ -3,9 +3,9 @@
 Đồ án **Ứng dụng thuật toán di truyền kết hợp 2-opt trong tối ưu hóa tuyến đường giao hàng**.
 Một xe rời kho, ghé mỗi điểm đúng một lần rồi trở về kho. Dữ liệu là tọa độ 2D mô phỏng, dùng khoảng cách Euclid theo đơn vị quy ước. Kết quả là tuyến tốt nhất tìm được, không bảo đảm tối ưu toàn cục.
 
-## Trạng thái và tài liệu
+## Trạng thái dự án và kết quả
 
-Đã hoàn thành Phần 1–3: mô hình và thiết kế, GA/Hybrid GA, giao diện tương tác và thực nghiệm. Phần 4 (báo cáo cuối cùng và bảo vệ) tiếp tục theo checklist.
+Sản phẩm SmartRoute GA đã hoàn thành các chức năng chính và có thể chạy trên Streamlit. Ứng dụng hỗ trợ GA cơ bản, Hybrid GA kết hợp 2-opt, sinh dữ liệu ngẫu nhiên hoặc nhập CSV, kiểm tra tính hợp lệ của tuyến, so sánh kết quả, trực quan hóa hội tụ và xuất dữ liệu. Dự án có bộ kiểm thử tự động và kết quả thực nghiệm trên các bộ 10, 20 và 50 điểm giao hàng.
 
 - [Dữ liệu đầu vào mẫu](docs/examples/delivery_points.csv).
 - [Tuyến đường GA xuất mẫu](docs/examples/smartroute_ga_route.csv).
@@ -140,6 +140,6 @@ docs/
     reports/figures/           Báo cáo cuối và hình minh họa
 ```
 
-`.venv`, `.tmp` và cache được loại khỏi Git. Báo cáo PDF tối đa 20 trang thuộc Phần 4.
+`.venv`, `.tmp` và cache được loại khỏi Git.
 
 Đã sắp xếp lại ngày 13/11/2026: tài liệu và báo cáo tập trung trong docs; số liệu thực nghiệm nằm trong experiments/results. Sau khi sắp xếp, 65 test đều đạt và mã băm của 41 file mã nguồn/kiểm thử/thư viện/kết quả khớp trước khi sắp xếp. Các liên kết tài liệu đã được kiểm tra. Cache và file tạm có thể được Python hoặc pytest tự tạo lại khi chạy.
