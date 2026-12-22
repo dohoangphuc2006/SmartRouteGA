@@ -90,9 +90,9 @@ Cấu hình không hợp lệ (ví dụ tournament lớn hơn quần thể) hi�
 .\.venv\Scripts\python.exe -X utf8 -m pytest -q
 ```
 
-Đã đạt **118 test** ngày 13/11/2026, gồm 47 ca bổ sung cho CSV/xác thực. Bao phủ ví dụ tính tay, nghiệm chính xác cho bài toán nhỏ, seed tái lập, toán tử và lịch 2-opt, xuất file/benchmark, biểu đồ, các chế độ giao diện, CSV hợp lệ/sai, chuyển nguồn dữ liệu, 3/100 điểm và từ chối nghiệm sai. Đã chạy thử CSV mẫu trên trình duyệt và tải lại CSV tuyến. Có thể xem [tuyến GA xuất từ lần chạy thử](docs/examples/smartroute_ga_route.csv).
+Kết quả kiểm thử ngày 13/11/2026 ghi nhận **118 ca kiểm thử đạt**. Bộ kiểm thử bao phủ tính khoảng cách, tính hợp lệ của tuyến TSP, khả năng tái lập theo seed, toán tử GA, 2-opt, nhập/xuất CSV, biểu đồ, thực nghiệm và các chức năng giao diện. Có thể xem [tuyến GA xuất từ lần chạy thử](docs/examples/smartroute_ga_route.csv).
 
-Streamlit AppTest cần kết nối socket nội bộ. Trong môi trường Codex hạn chế mạng, các test giao diện được chạy ngoài sandbox; terminal thông thường trên máy dùng lệnh trên.
+Kiểm thử giao diện bằng Streamlit AppTest cần cho phép kết nối mạng nội bộ (localhost).
 
 ## Chạy lại thực nghiệm
 
@@ -141,5 +141,3 @@ docs/
 ```
 
 `.venv`, `.tmp` và cache được loại khỏi Git.
-
-Đã sắp xếp lại ngày 13/11/2026: tài liệu và báo cáo tập trung trong docs; số liệu thực nghiệm nằm trong experiments/results. Sau khi sắp xếp, 65 test đều đạt và mã băm của 41 file mã nguồn/kiểm thử/thư viện/kết quả khớp trước khi sắp xếp. Các liên kết tài liệu đã được kiểm tra. Cache và file tạm có thể được Python hoặc pytest tự tạo lại khi chạy.
