@@ -111,16 +111,21 @@ Có thể dùng `--population` và `--generations` để đổi cấu hình. Fil
 ## Cấu trúc dự án
 
 ```text
+.gitignore                     Quy tắc loại trừ file khỏi Git
+.streamlit/
+    config.toml                Cấu hình giao diện Streamlit
 README.md                      Hướng dẫn chạy và kiểm thử
 requirements.txt               Thư viện chạy
 requirements-dev.txt           Thư viện kiểm thử
 app.py                         Giao diện Streamlit
 models.py                      Cấu hình, lịch sử, trace và kết quả
 algorithms/
+    __init__.py                Khai báo gói thuật toán
     genetic_algorithm.py       Khởi tạo và vòng lặp GA/Hybrid
     operators.py               Tournament, OX, swap, elitism
     two_opt.py                 First improvement 2-opt
 utils/
+    __init__.py                Khai báo gói tiện ích
     validation.py              Kiểm tra đầu vào và nghiệm kết quả
     csv_io.py                  Đọc CSV UTF-8/BOM, kiểm tra ID/tọa độ
     data_generator.py          Sinh tọa độ có seed
@@ -128,16 +133,23 @@ utils/
     visualization.py           Hình tuyến, hội tụ và tổng hợp
     export.py                  CSV/ZIP/JSON/PNG
 experiments/
+    __init__.py                Khai báo gói thực nghiệm
     benchmark.py               Thực nghiệm theo cặp, tổng hợp
     results/                   Số liệu thật và hình
-tests/                         Kiểm thử tự động
+tests/
+    test_app.py                Kiểm thử giao diện
+    test_app_csv.py            Kiểm thử nhập CSV trên giao diện
+    test_csv_validation.py     Kiểm thử CSV và xác thực kết quả
+    test_distance.py           Kiểm thử tính khoảng cách
+    test_exports_benchmark.py  Kiểm thử xuất dữ liệu và thực nghiệm
+    test_genetic_algorithm.py   Kiểm thử GA và Hybrid
+    test_operators.py          Kiểm thử toán tử di truyền
+    test_two_opt.py            Kiểm thử 2-opt
+    test_visualization.py      Kiểm thử biểu đồ
 docs/
-    SmartRoute-GA-TASKS.md      Kế hoạch và checklist
-    PHAN_1_THIET_KE.md          Mô hình và thiết kế
-    PHAN_2_3_KET_QUA.md         Kết quả và hướng dẫn kiểm tra
-    CSV_VALIDATION.md          Hướng dẫn CSV và nghiệm thu bổ sung
-    examples/                 CSV đầu vào mẫu và tuyến xuất thực tế
-    reports/figures/           Báo cáo cuối và hình minh họa
+    examples/
+        delivery_points.csv        CSV tọa độ đầu vào mẫu
+        smartroute_ga_route.csv    CSV tuyến đường xuất mẫu
 ```
 
 `.venv`, `.tmp` và cache được loại khỏi Git.
